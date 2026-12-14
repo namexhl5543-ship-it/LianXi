@@ -26,3 +26,7 @@ Git版本管理和后端API开发。
 - SQLAIchemy ORM
 - 文档上传与管理
 - RAG 知识库功能
+
+## Developer
+
+Personal AI Engineering Learning Project
